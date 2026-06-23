@@ -1,0 +1,6 @@
+{
+  "name": "MyDoctor",
+  "description": "A luxury private hospital companion with AI-powered diagnostics, biometric authentication, real-time hospital API syncing, drug ordering, homecare management, and encrypted patient history.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
